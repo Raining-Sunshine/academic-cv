@@ -21,4 +21,3 @@ const observer = new IntersectionObserver(
 );
 
 sections.forEach((section) => observer.observe(section));
-document.querySelector("#print-cv").addEventListener("click", () => window.print());
